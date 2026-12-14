@@ -7,7 +7,7 @@ Entreno redes neuronales en simulación, mido qué aprendieron de verdad y las l
 
 *I train neural networks in simulation, measure what they actually learned, and bring them to real hardware.*
 
-## [Learning Robot Arm](https://github.com/Jowl0/brazo-robot)
+## [Learning Robot Arm](https://github.com/Jowl0/learning-robot-arm)
 
 Un brazo que **ve** con una red convolucional, **decide** con una red entrenada por imitación y **corrige** milímetros con lo que aprendió de sus propios intentos. En progreso.
 
@@ -33,9 +33,9 @@ Medido en simulación, en 300 casos no usados al entrenar, contra reglas escrita
 
 *Measured in simulation on 300 held-out cases, against hand-written rules. The networks are trained in PyTorch on over a million decisions generated in a custom simulator, and run in Rust with inference written from scratch. Testing each part separately showed that the gain comes from the learned corrections, not from more imitation.*
 
-[Simulación en vivo · *Live simulation*](https://brazo-robot.jowlab.com/) | [Código y resultados · *Code and results*](https://github.com/Jowl0/brazo-robot)
+[Simulación en vivo · *Live simulation*](https://brazo-robot.jowlab.com/) | [Código y resultados · *Code and results*](https://github.com/Jowl0/learning-robot-arm)
 
-## [Cantor Set](https://github.com/Jowl0/Conjunto_De_Cantor)
+## [Cantor Set](https://github.com/Jowl0/cantor-set)
 
 Un fractal calculado en Rust y explorado en Python. Lo interesante fue medirlo: Rust calcula rápido, pero pasar los datos a Python se come casi toda la ventaja.
 
