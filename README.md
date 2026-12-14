@@ -1,21 +1,60 @@
-# Joel Reyes García
+<picture>
+<source media="(prefers-color-scheme: dark)" srcset="imagenes/portada_oscuro.svg">
+<img src="imagenes/portada_claro.svg" width="100%" alt="Joel Reyes García. Matemáticas Algorítmicas e IA. Algorithmic Mathematics and AI. ESFM, IPN, México">
+</picture>
 
-Estudio Matemáticas Algorítmicas en la ESFM (IPN), con enfoque en inteligencia artificial. Me interesa entrenar redes en simulación, medir qué aprendieron y llevarlas al mundo real.
+Entreno redes neuronales en simulación, mido qué aprendieron de verdad y las llevo al mundo real.
 
-## Proyectos
+*I train neural networks in simulation, measure what they actually learned, and bring them to real hardware.*
 
-**[Brazo robot](https://github.com/Jowl0/brazo-robot)** · en progreso<br>
-Un brazo que ve con una red convolucional, decide por imitación y corrige milímetros con lo que aprendió de sus intentos. En simulación coloca 300 de 300 cubos, el 83 % al primer intento (66 % con reglas a mano).<br>
-PyTorch · Rust · MuJoCo · ESP32 · [simulación en vivo](https://brazo-robot.jowlab.com/)
+## [Learning Robot Arm](https://github.com/Jowl0/brazo-robot)
 
-**[Conjunto de Cantor](https://github.com/Jowl0/Conjunto_De_Cantor)**<br>
-Cálculo en Rust, exploración en Python y una medición de cuánto se gana al combinarlos.<br>
-Rust · PyO3 · Python
+Un brazo que **ve** con una red convolucional, **decide** con una red entrenada por imitación y **corrige** milímetros con lo que aprendió de sus propios intentos. En progreso.
 
-## Herramientas
+*It **sees** with a convolutional network, **decides** with a network trained by imitation, and **corrects** by millimeters using what it learned from its own attempts. Work in progress.*
 
-Python, PyTorch, Rust, C++ (Arduino), LaTeX y Linux. La electrónica y la impresión 3D son mi hobby.
+<table>
+<tr>
+<td width="50%"><img src="imagenes/simulacion.gif" width="100%" alt="En simulación, la red toma el cubo y lo deja en la meta"></td>
+<td width="50%"><img src="imagenes/brazo_real.gif" width="100%" alt="El brazo real toma el cubo, visto desde su cámara"></td>
+</tr>
+<tr>
+<td align="center">Simulación · <em>Simulation</em></td>
+<td align="center">Brazo real · <em>Real arm</em></td>
+</tr>
+</table>
 
-## Contacto
+<picture>
+<source media="(prefers-color-scheme: dark)" srcset="imagenes/brazo_oscuro.svg">
+<img src="imagenes/brazo_claro.svg" width="100%" alt="En simulación: 300 de 300 cubos en su lugar, 83 % al primer intento y 1.7 mm de error. Con reglas a mano: 299, 66 % y 3.1 mm">
+</picture>
+
+Medido en simulación, en 300 casos no usados al entrenar, contra reglas escritas a mano. Las redes se entrenan en PyTorch con más de un millón de decisiones generadas en un simulador propio, y corren en Rust con inferencia escrita desde cero. Al probar cada parte por separado, la mejora vino de las correcciones aprendidas, no de imitar más.
+
+*Measured in simulation on 300 held-out cases, against hand-written rules. The networks are trained in PyTorch on over a million decisions generated in a custom simulator, and run in Rust with inference written from scratch. Testing each part separately showed that the gain comes from the learned corrections, not from more imitation.*
+
+[Simulación en vivo · *Live simulation*](https://brazo-robot.jowlab.com/) | [Código y resultados · *Code and results*](https://github.com/Jowl0/brazo-robot)
+
+## [Cantor Set](https://github.com/Jowl0/Conjunto_De_Cantor)
+
+Un fractal calculado en Rust y explorado en Python. Lo interesante fue medirlo: Rust calcula rápido, pero pasar los datos a Python se come casi toda la ventaja.
+
+*A fractal computed in Rust and explored in Python. Measuring it was the interesting part: Rust computes fast, but handing the data to Python eats most of the advantage.*
+
+<picture>
+<source media="(prefers-color-scheme: dark)" srcset="imagenes/cantor_oscuro.svg">
+<img src="imagenes/cantor_claro.svg" width="100%" alt="4 194 304 intervalos: Python puro 1037 ms, Rust desde Python 653 ms, solo el cálculo en Rust 102 ms">
+</picture>
+
+## Tools
+
+| Área · *Area* | Herramientas · *Tools* |
+|---|---|
+| **IA** · *AI* | PyTorch, NumPy, OpenCV |
+| **Simulación** · *Simulation* | Rust, Python, MuJoCo |
+| **Sistema y escritura** · *Systems and writing* | Linux (NixOS), Git, LaTeX |
+| **Por gusto** · *For fun* | ESP32 (C++), electrónica e impresión 3D · *electronics and 3D printing* |
+
+## Contact
 
 [reyesgarciajoel3@gmail.com](mailto:reyesgarciajoel3@gmail.com)
