@@ -9,14 +9,16 @@ Entreno redes neuronales en simulación, mido qué aprendieron de verdad y las l
 
 ## [Learning Robot Arm](https://github.com/Jowl0/learning-robot-arm)
 
+<a href="https://github.com/Jowl0/learning-robot-arm"><img src="imagenes/portada_brazo.jpg" width="100%" alt="learning-robot-arm, Joel Reyes García. El brazo simulado lleva el cubo a la meta"></a>
+
 Un brazo que **ve** con una red convolucional, **decide** con una red entrenada por imitación y **corrige** milímetros con lo que aprendió de sus propios intentos. En progreso.
 
 *It **sees** with a convolutional network, **decides** with a network trained by imitation, and **corrects** by millimeters using what it learned from its own attempts. Work in progress.*
 
 <table>
 <tr>
-<td width="50%"><img src="imagenes/simulacion.gif" width="100%" alt="En simulación, la red toma el cubo y lo deja en la meta"></td>
-<td width="50%"><img src="imagenes/brazo_real.gif" width="100%" alt="El brazo real toma el cubo, visto desde su cámara"></td>
+<td width="50%"><img src="imagenes/simulacion.webp" width="100%" alt="En simulación, la red toma el cubo y lo deja en la meta"></td>
+<td width="50%"><img src="imagenes/brazo_real.webp" width="100%" alt="El brazo real toma el cubo, visto desde su cámara"></td>
 </tr>
 <tr>
 <td align="center">Simulación · <em>Simulation</em></td>
