@@ -62,7 +62,7 @@ Un fractal calculado en Rust y explorado en Python. Lo interesante fue medirlo: 
 
 | Área · *Area* | Herramientas · *Tools* |
 |---|---|
-| **IA** · *AI* | PyTorch, NumPy, OpenCV |
+| **IA** · *AI* | PyTorch, scikit-learn, NumPy, pandas, OpenCV |
 | **Simulación** · *Simulation* | Rust, Python, MuJoCo |
 | **Sistema y escritura** · *Systems and writing* | Linux (NixOS), Git, LaTeX |
 | **Por gusto** · *For fun* | ESP32 (C++), electrónica e impresión 3D · *electronics and 3D printing* |
