@@ -7,6 +7,8 @@ Entreno redes neuronales en simulación, mido qué aprendieron de verdad y las l
 
 *I train neural networks in simulation, measure what they actually learned, and bring them to real hardware.*
 
+**[jowlab.com](https://jowlab.com)**: mi CV interactivo, con todos los proyectos · *my interactive CV, with every project*
+
 ## [Learning Robot Arm](https://github.com/Jowl0/learning-robot-arm)
 
 <a href="https://github.com/Jowl0/learning-robot-arm"><img src="imagenes/portada_brazo.jpg" width="100%" alt="learning-robot-arm, Joel Reyes García. El brazo simulado lleva el cubo a la meta"></a>
@@ -36,6 +38,14 @@ Medido en simulación, en 300 casos no usados al entrenar, contra reglas escrita
 *Measured in simulation on 300 held-out cases, against hand-written rules. The networks are trained in PyTorch on over a million decisions generated in a custom simulator, and run in Rust with inference written from scratch. Testing each part separately showed that the gain comes from the learned corrections, not from more imitation.*
 
 [Simulación en vivo · *Live simulation*](https://brazo-robot.jowlab.com/) | [Código y resultados · *Code and results*](https://github.com/Jowl0/learning-robot-arm)
+
+## [Fuzzy C-means](https://github.com/Jowl0/fuzzy-c-means)
+
+Agrupar flores con un algoritmo que avisa cuando duda. Acierta lo mismo que K-means, 134 de 150, pero sus 16 errores están entre las 43 flores en las que duda. En equipo con Rodrigo Sosa Mendoza.
+
+*Grouping flowers with an algorithm that says when it is unsure. It is as accurate as K-means, 134 of 150, but all 16 mistakes are among the 43 flowers it doubts. Teamwork with Rodrigo Sosa Mendoza.*
+
+<a href="https://github.com/Jowl0/fuzzy-c-means"><img src="imagenes/fuzzy.png" width="100%" alt="Cada flor según la certeza del algoritmo: los 16 errores están entre las 43 con certeza menor a 0.8"></a>
 
 ## [Cantor Set](https://github.com/Jowl0/cantor-set)
 
